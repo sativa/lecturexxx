@@ -216,3 +216,5 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.history/main_20260513112812.py
+.history/main_20260513112813.py
